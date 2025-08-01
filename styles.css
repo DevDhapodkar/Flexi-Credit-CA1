@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.top-header {
+  background: lightblue;
+  color: #333;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.navigation {
+  background: lightgreen;
+  margin-bottom: 20px;
+}
+.navigation ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+.navigation li {
+  margin: 0 20px;
+}
+.navigation a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 0;
+  display: block;
+}
+.navigation a:hover {
+  text-decoration: underline;
+}
+
+.main-content-area {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 20px;
+  flex: 1;
+  margin-bottom: 20px;
+}
+.left-sidebar {
+  background: pink;
+  flex: 1 1 150px;
+  min-width: 120px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 6px;
+}
+.right-sidebar {
+  background: orange;
+  flex: 1 1 150px;
+  min-width: 120px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 6px;
+}
+.main-content {
+  background: #fafafa;
+  flex: 2 1 300px;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+.main-content p {
+  color: grey;
+}
+
+.footer {
+  background: forestgreen;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0 10px 0;
+  border-radius: 0 0 6px 6px;
+}
+
+@media (max-width: 800px) {
+  .main-content-area {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .left-sidebar, .right-sidebar, .main-content {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    border: none;
+    box-shadow: none;
+  }
+  .main-content-area {
+    padding: 10px;
+    gap: 10px;
+  }
+  .top-header, .footer {
+    padding: 10px;
+  }
+  .navigation ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .navigation li {
+    margin: 5px 0;
+  }
+} 
